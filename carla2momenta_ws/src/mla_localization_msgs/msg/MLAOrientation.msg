@@ -1,0 +1,10 @@
+#MSG: mla_localization_lad_msgs/MLAOrientation
+uint8 MLA_EULER_GLOBAL = 1
+uint8 MLA_QUATERNION_GLOBAL = 2
+uint8 MLA_EULER_LOCAL = 4
+uint8 MLA_QUATERNION_LOCAL = 8
+uint8 available
+mla_localization_lad_msgs/MLAEuler euler_global
+mla_localization_lad_msgs/MLAQuaternion quaternion_global
+mla_localization_lad_msgs/MLAEuler euler_local
+mla_localization_lad_msgs/MLAQuaternion quaternion_local

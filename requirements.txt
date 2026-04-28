@@ -1,0 +1,47 @@
+# pip install pycryptodome rospkg catkin-pkg empy pyparsing rospy_message_converter av lz4 -i https://mirrors.aliyun.com/pypi/simple/
+#pycryptodome：即报错中缺失的Cryptodome，是 ROSbag 加解密功能的核心依赖；
+#rospkg：ROS 包管理核心模块，rospy/roslib的基础依赖；
+#catkin-pkg/empy/pyparsing：ROS 编译 / 包解析的配套依赖，确保rospkg等模块正常运行。
+pycryptodome
+rospkg
+catkin-pkg
+empy
+pyparsing
+rospy_message_converter
+av
+lz4
+attrs==22.1.0
+beautifulsoup4==4.10.0
+catkin-pkg==0.4.23
+certifi==2022.12.7
+Cython==0.29.26
+distro==1.6.0
+docutils==0.17.1
+easydict==1.9
+filelock==3.4.2
+google==3.0.0
+nose==1.3.7
+numpy==1.21.3
+opencv-python==4.5.5.62
+pandas==1.3.5
+pika==1.2.0
+Pillow==8.4.0
+pip==21.3.1
+protobuf==3.19.0
+pycurl==7.43.0
+PyMySQL==1.0.2
+pyparsing==2.4.7
+pyproj==3.2.1
+python-dateutil==2.8.2
+pytz==2022.6
+PyYAML==5.4.1
+ruamel.yaml==0.17.21
+ruamel.yaml.clib==0.2.7
+scipy==1.7.3
+setuptools==20.7.0
+simplejson==3.19.1
+six==1.16.0
+soupsieve==2.2.1
+websockets==10.0
+wheel==0.29.0
+open3d

@@ -1,0 +1,3 @@
+uint8 MLA_STATUS_INFO = 1
+uint8 available
+mla_localization_lad_msgs/MLAStatusInfo status_info

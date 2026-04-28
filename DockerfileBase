@@ -1,0 +1,21 @@
+#FROM ros:kinetic
+FROM registry.cn-hangzhou.aliyuncs.com/wxa/ros_mfr_adaptor
+#安装依赖库
+RUN apt-get update && apt-get install -y libpcl-dev pcl-tools
+#设置安装源
+COPY sources.list get-pip.py get-pip-27.py /etc/apt/
+#系统添加开源GPG密钥，以便信任特定安装源
+RUN apt-key adv --keyserver keyserver.ubuntu.com --recv-keys B53DC80D13EDEF05 && apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 3B4FE6ACC0B21F32
+#安装依赖库
+RUN apt-get update && apt-get install -y python3.7 python3.7-dev python3-pip procps vim wget curl libgl1-mesa-glx
+#设置python3软链接
+RUN rm  /usr/bin/python3 && ln -s /usr/bin/python3.7 /usr/bin/python3
+# 使用Python3.7来运行get-pip脚本，安装对应的pip
+RUN python3 /etc/apt//get-pip.py -i https://pypi.tuna.tsinghua.edu.cn/simple
+# 使用Python2.7来运行get-pip-27脚本，安装对应的pip
+RUN python2 /etc/apt/get-pip-27.py -i https://pypi.tuna.tsinghua.edu.cn/simple
+# 安装python3和python2的库
+RUN pip3 install pyyaml easydict protobuf==3.19.0 websockets simplejson geojson pandas==1.3.5 numpy==1.19.5 python-pcl==0.3.0a1 pyproj scipy av==12.1.0 attr rospy_message_converter opencv-python==4.5.5.62 pillow pybase64==1.3.1 rospkg -i https://pypi.tuna.tsinghua.edu.cn/simple
+RUN pip2 install pillow -i https://pypi.tuna.tsinghua.edu.cn/simple
+# 增量安装库
+RUN apt-get update && apt-get install -y jq

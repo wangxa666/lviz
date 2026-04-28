@@ -1,0 +1,8 @@
+prefix=/home/wxa/Desktop/work/lviz-real-time/carla2momenta_ws/devel
+
+Name: mla_localization_lad_msgs
+Description: Description of mla_localization_lad_msgs
+Version: 0.0.0
+Cflags: -I/home/wxa/Desktop/work/lviz-real-time/carla2momenta_ws/devel/include
+Libs: -L${prefix}/lib 
+Requires: message_runtime

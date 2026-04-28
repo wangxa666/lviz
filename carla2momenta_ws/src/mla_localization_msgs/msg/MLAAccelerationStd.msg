@@ -1,0 +1,5 @@
+uint8 MLA_ACC_STD_GLOBAL = 1
+uint8 MLA_ACC_STD_LOCAL = 2
+uint8 available
+mla_localization_lad_msgs/MLAAccStdGlobal acc_std_global
+mla_localization_lad_msgs/MLAAccStdLocal acc_std_local

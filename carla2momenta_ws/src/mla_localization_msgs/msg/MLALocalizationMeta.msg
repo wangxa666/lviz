@@ -1,0 +1,3 @@
+#MSG: mla_localization_lad_msgs/MLALocalizationMeta
+uint64 timestamp_us
+uint64 seq

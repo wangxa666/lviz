@@ -1,0 +1,111 @@
+;; Auto-generated. Do not edit!
+
+
+(when (boundp 'mla_localization_lad_msgs::MLARoadLaneIdInfo)
+  (if (not (find-package "MLA_LOCALIZATION_LAD_MSGS"))
+    (make-package "MLA_LOCALIZATION_LAD_MSGS"))
+  (shadow 'MLARoadLaneIdInfo (find-package "MLA_LOCALIZATION_LAD_MSGS")))
+(unless (find-package "MLA_LOCALIZATION_LAD_MSGS::MLAROADLANEIDINFO")
+  (make-package "MLA_LOCALIZATION_LAD_MSGS::MLAROADLANEIDINFO"))
+
+(in-package "ROS")
+;;//! \htmlinclude MLARoadLaneIdInfo.msg.html
+
+
+(defclass mla_localization_lad_msgs::MLARoadLaneIdInfo
+  :super ros::object
+  :slots (_ur_id _tile_id _road_count _lane_id _reserved ))
+
+(defmethod mla_localization_lad_msgs::MLARoadLaneIdInfo
+  (:init
+   (&key
+    ((:ur_id __ur_id) 0)
+    ((:tile_id __tile_id) 0)
+    ((:road_count __road_count) 0)
+    ((:lane_id __lane_id) 0)
+    ((:reserved __reserved) 0)
+    )
+   (send-super :init)
+   (setq _ur_id (round __ur_id))
+   (setq _tile_id (round __tile_id))
+   (setq _road_count (round __road_count))
+   (setq _lane_id (round __lane_id))
+   (setq _reserved (round __reserved))
+   self)
+  (:ur_id
+   (&optional __ur_id)
+   (if __ur_id (setq _ur_id __ur_id)) _ur_id)
+  (:tile_id
+   (&optional __tile_id)
+   (if __tile_id (setq _tile_id __tile_id)) _tile_id)
+  (:road_count
+   (&optional __road_count)
+   (if __road_count (setq _road_count __road_count)) _road_count)
+  (:lane_id
+   (&optional __lane_id)
+   (if __lane_id (setq _lane_id __lane_id)) _lane_id)
+  (:reserved
+   (&optional __reserved)
+   (if __reserved (setq _reserved __reserved)) _reserved)
+  (:serialization-length
+   ()
+   (+
+    ;; uint16 _ur_id
+    2
+    ;; uint32 _tile_id
+    4
+    ;; uint32 _road_count
+    4
+    ;; uint32 _lane_id
+    4
+    ;; uint16 _reserved
+    2
+    ))
+  (:serialize
+   (&optional strm)
+   (let ((s (if strm strm
+              (make-string-output-stream (send self :serialization-length)))))
+     ;; uint16 _ur_id
+       (write-word _ur_id s)
+     ;; uint32 _tile_id
+       (write-long _tile_id s)
+     ;; uint32 _road_count
+       (write-long _road_count s)
+     ;; uint32 _lane_id
+       (write-long _lane_id s)
+     ;; uint16 _reserved
+       (write-word _reserved s)
+     ;;
+     (if (null strm) (get-output-stream-string s))))
+  (:deserialize
+   (buf &optional (ptr- 0))
+   ;; uint16 _ur_id
+     (setq _ur_id (sys::peek buf ptr- :short)) (incf ptr- 2)
+   ;; uint32 _tile_id
+     (setq _tile_id (sys::peek buf ptr- :integer)) (incf ptr- 4)
+   ;; uint32 _road_count
+     (setq _road_count (sys::peek buf ptr- :integer)) (incf ptr- 4)
+   ;; uint32 _lane_id
+     (setq _lane_id (sys::peek buf ptr- :integer)) (incf ptr- 4)
+   ;; uint16 _reserved
+     (setq _reserved (sys::peek buf ptr- :short)) (incf ptr- 2)
+   ;;
+   self)
+  )
+
+(setf (get mla_localization_lad_msgs::MLARoadLaneIdInfo :md5sum-) "6401b02517079499dbfd18d5fa820bef")
+(setf (get mla_localization_lad_msgs::MLARoadLaneIdInfo :datatype-) "mla_localization_lad_msgs/MLARoadLaneIdInfo")
+(setf (get mla_localization_lad_msgs::MLARoadLaneIdInfo :definition-)
+      "#MSG: mla_localization_lad_msgs/MLARoadLaneIdInfo
+uint16 ur_id
+uint32 tile_id
+uint32 road_count
+uint32 lane_id
+uint16 reserved
+")
+
+
+
+(provide :mla_localization_lad_msgs/MLARoadLaneIdInfo "6401b02517079499dbfd18d5fa820bef")
+
+

@@ -1,0 +1,6 @@
+#MSG: mla_localization_lad_msgs/MLAAcceleration
+uint8 MLA_ACC_GLOBAL = 1
+uint8 MLA_ACC_LOCAL = 2
+uint8 available
+mla_localization_lad_msgs/MLAAccGlobal acceleration_global
+mla_localization_lad_msgs/MLAAccLocal acceleration_local

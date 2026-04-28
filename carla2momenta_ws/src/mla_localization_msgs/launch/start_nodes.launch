@@ -1,0 +1,11 @@
+<launch>
+    <!-- 启动 imu_converter_node -->
+    <node name="imu_converter_node" pkg="mla_localization_lad_msgs" type="imu_converter_node" output="screen">
+        <!-- 添加参数（如果需要） -->
+    </node>
+
+    <!-- 启动 egopose_converter_node -->
+    <node name="egopose_converter_node" pkg="mla_localization_lad_msgs" type="egopose_converter_node" output="screen">
+        <!-- 添加参数（如果需要） -->
+    </node>
+</launch>

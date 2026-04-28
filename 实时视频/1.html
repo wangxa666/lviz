@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-time
+        Video Stream</title>
+</head>
+<body>
+    <h1>实时视频流</h1>
+    <canvas id="canvas" width="640" height="360"></canvas>  <!-- 使用 canvas 显示视频帧 -->
+
+    <script>
+        const canvas = document.getElementById("canvas");
+        const ctx = canvas.getContext("2d");
+
+        // 建立 WebSocket 连接
+        const socket = new WebSocket("ws://localhost:3000");
+
+        socket.onmessage = (event) => {
+            const base64Data = event.data;
+            const img = new Image();
+            img.src = "data:image/jpeg;base64," + base64Data;
+
+            img.onload = function () {
+                // 将每帧图像绘制到 canvas 上
+                ctx.clearRect(0, 0, canvas.width, canvas.height);  // 清除画布
+                ctx.drawImage(img, 0, 0);  // 绘制图像到 canvas
+            };
+        };
+
+        socket.onopen = () => {
+            console.log("WebSocket 连接已打开");
+        };
+
+        socket.onerror = (error) => {
+            console.error("WebSocket 错误:", error);
+        };
+
+        socket.onclose = () => {
+            console.log("WebSocket 连接已关闭");
+        };
+    </script>
+</body>
+</html>

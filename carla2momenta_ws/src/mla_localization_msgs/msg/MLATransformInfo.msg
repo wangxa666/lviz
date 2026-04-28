@@ -1,0 +1,4 @@
+#MSG: mla_localization_lad_msgs/MLATransformInfo
+mla_localization_lad_msgs/MLAQuaternion transform_q
+mla_localization_lad_msgs/MLAPosLocal transform_t
+mla_localization_lad_msgs/MLAPosGlobal transform_center

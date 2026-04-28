@@ -1,0 +1,3 @@
+uint8 MLA_POSE_DETAIL_INFO = 1
+uint8 available
+mla_localization_lad_msgs/MLAPoseDetailInfo pose_detail_info

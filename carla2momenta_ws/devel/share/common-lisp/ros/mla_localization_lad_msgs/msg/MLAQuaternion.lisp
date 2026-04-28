@@ -1,0 +1,174 @@
+; Auto-generated. Do not edit!
+
+
+(cl:in-package mla_localization_lad_msgs-msg)
+
+
+;//! \htmlinclude MLAQuaternion.msg.html
+
+(cl:defclass <MLAQuaternion> (roslisp-msg-protocol:ros-message)
+  ((w
+    :reader w
+    :initarg :w
+    :type cl:float
+    :initform 0.0)
+   (x
+    :reader x
+    :initarg :x
+    :type cl:float
+    :initform 0.0)
+   (y
+    :reader y
+    :initarg :y
+    :type cl:float
+    :initform 0.0)
+   (z
+    :reader z
+    :initarg :z
+    :type cl:float
+    :initform 0.0))
+)
+
+(cl:defclass MLAQuaternion (<MLAQuaternion>)
+  ())
+
+(cl:defmethod cl:initialize-instance :after ((m <MLAQuaternion>) cl:&rest args)
+  (cl:declare (cl:ignorable args))
+  (cl:unless (cl:typep m 'MLAQuaternion)
+    (roslisp-msg-protocol:msg-deprecation-warning "using old message class name mla_localization_lad_msgs-msg:<MLAQuaternion> is deprecated: use mla_localization_lad_msgs-msg:MLAQuaternion instead.")))
+
+(cl:ensure-generic-function 'w-val :lambda-list '(m))
+(cl:defmethod w-val ((m <MLAQuaternion>))
+  (roslisp-msg-protocol:msg-deprecation-warning "Using old-style slot reader mla_localization_lad_msgs-msg:w-val is deprecated.  Use mla_localization_lad_msgs-msg:w instead.")
+  (w m))
+
+(cl:ensure-generic-function 'x-val :lambda-list '(m))
+(cl:defmethod x-val ((m <MLAQuaternion>))
+  (roslisp-msg-protocol:msg-deprecation-warning "Using old-style slot reader mla_localization_lad_msgs-msg:x-val is deprecated.  Use mla_localization_lad_msgs-msg:x instead.")
+  (x m))
+
+(cl:ensure-generic-function 'y-val :lambda-list '(m))
+(cl:defmethod y-val ((m <MLAQuaternion>))
+  (roslisp-msg-protocol:msg-deprecation-warning "Using old-style slot reader mla_localization_lad_msgs-msg:y-val is deprecated.  Use mla_localization_lad_msgs-msg:y instead.")
+  (y m))
+
+(cl:ensure-generic-function 'z-val :lambda-list '(m))
+(cl:defmethod z-val ((m <MLAQuaternion>))
+  (roslisp-msg-protocol:msg-deprecation-warning "Using old-style slot reader mla_localization_lad_msgs-msg:z-val is deprecated.  Use mla_localization_lad_msgs-msg:z instead.")
+  (z m))
+(cl:defmethod roslisp-msg-protocol:serialize ((msg <MLAQuaternion>) ostream)
+  "Serializes a message object of type '<MLAQuaternion>"
+  (cl:let ((bits (roslisp-utils:encode-double-float-bits (cl:slot-value msg 'w))))
+    (cl:write-byte (cl:ldb (cl:byte 8 0) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 8) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 16) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 24) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 32) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 40) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 48) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 56) bits) ostream))
+  (cl:let ((bits (roslisp-utils:encode-double-float-bits (cl:slot-value msg 'x))))
+    (cl:write-byte (cl:ldb (cl:byte 8 0) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 8) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 16) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 24) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 32) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 40) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 48) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 56) bits) ostream))
+  (cl:let ((bits (roslisp-utils:encode-double-float-bits (cl:slot-value msg 'y))))
+    (cl:write-byte (cl:ldb (cl:byte 8 0) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 8) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 16) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 24) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 32) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 40) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 48) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 56) bits) ostream))
+  (cl:let ((bits (roslisp-utils:encode-double-float-bits (cl:slot-value msg 'z))))
+    (cl:write-byte (cl:ldb (cl:byte 8 0) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 8) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 16) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 24) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 32) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 40) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 48) bits) ostream)
+    (cl:write-byte (cl:ldb (cl:byte 8 56) bits) ostream))
+)
+(cl:defmethod roslisp-msg-protocol:deserialize ((msg <MLAQuaternion>) istream)
+  "Deserializes a message object of type '<MLAQuaternion>"
+    (cl:let ((bits 0))
+      (cl:setf (cl:ldb (cl:byte 8 0) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 8) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 16) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 24) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 32) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 40) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 48) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 56) bits) (cl:read-byte istream))
+    (cl:setf (cl:slot-value msg 'w) (roslisp-utils:decode-double-float-bits bits)))
+    (cl:let ((bits 0))
+      (cl:setf (cl:ldb (cl:byte 8 0) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 8) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 16) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 24) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 32) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 40) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 48) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 56) bits) (cl:read-byte istream))
+    (cl:setf (cl:slot-value msg 'x) (roslisp-utils:decode-double-float-bits bits)))
+    (cl:let ((bits 0))
+      (cl:setf (cl:ldb (cl:byte 8 0) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 8) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 16) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 24) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 32) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 40) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 48) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 56) bits) (cl:read-byte istream))
+    (cl:setf (cl:slot-value msg 'y) (roslisp-utils:decode-double-float-bits bits)))
+    (cl:let ((bits 0))
+      (cl:setf (cl:ldb (cl:byte 8 0) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 8) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 16) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 24) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 32) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 40) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 48) bits) (cl:read-byte istream))
+      (cl:setf (cl:ldb (cl:byte 8 56) bits) (cl:read-byte istream))
+    (cl:setf (cl:slot-value msg 'z) (roslisp-utils:decode-double-float-bits bits)))
+  msg
+)
+(cl:defmethod roslisp-msg-protocol:ros-datatype ((msg (cl:eql '<MLAQuaternion>)))
+  "Returns string type for a message object of type '<MLAQuaternion>"
+  "mla_localization_lad_msgs/MLAQuaternion")
+(cl:defmethod roslisp-msg-protocol:ros-datatype ((msg (cl:eql 'MLAQuaternion)))
+  "Returns string type for a message object of type 'MLAQuaternion"
+  "mla_localization_lad_msgs/MLAQuaternion")
+(cl:defmethod roslisp-msg-protocol:md5sum ((type (cl:eql '<MLAQuaternion>)))
+  "Returns md5sum for a message object of type '<MLAQuaternion>"
+  "2b82aaf9e8e0ae143191a8612f5c5d4c")
+(cl:defmethod roslisp-msg-protocol:md5sum ((type (cl:eql 'MLAQuaternion)))
+  "Returns md5sum for a message object of type 'MLAQuaternion"
+  "2b82aaf9e8e0ae143191a8612f5c5d4c")
+(cl:defmethod roslisp-msg-protocol:message-definition ((type (cl:eql '<MLAQuaternion>)))
+  "Returns full string definition for message of type '<MLAQuaternion>"
+  (cl:format cl:nil "#MSG: mla_localization_lad_msgs/MLAQuaternion~%float64 w~%float64 x~%float64 y~%float64 z~%~%"))
+(cl:defmethod roslisp-msg-protocol:message-definition ((type (cl:eql 'MLAQuaternion)))
+  "Returns full string definition for message of type 'MLAQuaternion"
+  (cl:format cl:nil "#MSG: mla_localization_lad_msgs/MLAQuaternion~%float64 w~%float64 x~%float64 y~%float64 z~%~%"))
+(cl:defmethod roslisp-msg-protocol:serialization-length ((msg <MLAQuaternion>))
+  (cl:+ 0
+     8
+     8
+     8
+     8
+))
+(cl:defmethod roslisp-msg-protocol:ros-message-to-list ((msg <MLAQuaternion>))
+  "Converts a ROS message object to a list"
+  (cl:list 'MLAQuaternion
+    (cl:cons ':w (w msg))
+    (cl:cons ':x (x msg))
+    (cl:cons ':y (y msg))
+    (cl:cons ':z (z msg))
+))
